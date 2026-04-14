@@ -1,0 +1,19 @@
+{
+  "companies": [
+    "Google",
+    "Tesla",
+    "NVIDIA",
+    "Meta",
+    "Apple",
+    "Microsoft",
+    "Amazon",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "limits": {
+    "dailyImportant": 8,
+    "aiGeneral": 5,
+    "civilEngineeringAi": 5,
+    "companyPerCompany": 3
+  }
+}

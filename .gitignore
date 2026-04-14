@@ -1,0 +1,5 @@
+data/news-cache.json
+node_modules/
+
+.vercel
+.wrangler

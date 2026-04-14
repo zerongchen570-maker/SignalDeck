@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signal Deck</title>
+    <meta
+      name="description"
+      content="A four-hour news board for essential global headlines, general AI, civil engineering AI, and your tracked companies."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="masthead">
+        <div class="brand-lockup">
+          <p class="eyebrow">4-hour newsroom</p>
+          <h1>Signal Deck</h1>
+        </div>
+        <button class="refresh-button" type="button" data-refresh-button>
+          Refresh now
+        </button>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="hero-kicker">Curated for fast scanning</p>
+            <h2>
+              One page for the stories that move markets, models, infrastructure,
+              and your watchlist.
+            </h2>
+            <p class="hero-text">
+              The board auto-refreshes every four hours and keeps the layout
+              focused on signal over clutter.
+            </p>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-line">
+              <span>Status</span>
+              <strong data-status-text>Loading latest briefing...</strong>
+            </div>
+            <div class="meta-line">
+              <span>Last update</span>
+              <strong data-updated-at>Checking feeds</strong>
+            </div>
+            <div class="meta-line">
+              <span>Next refresh</span>
+              <strong data-next-refresh>In 4 hours</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="summary-strip" data-summary-strip></section>
+
+        <section class="news-layout" data-news-root>
+          <p class="loading-state">Loading the first briefing...</p>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

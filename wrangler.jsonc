@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "signal-deck",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-04-14",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "NEWS_CACHE"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 */4 * * *"]
+  }
+}

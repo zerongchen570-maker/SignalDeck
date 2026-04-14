@@ -1,0 +1,18 @@
+{
+  "name": "news-briefing-board",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "wrangler dev",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "local": "node server.mjs",
+    "refresh": "node scripts/fetch-news.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "wrangler": "^4.82.2"
+  }
+}
